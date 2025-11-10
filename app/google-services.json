@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "871718845571",
+    "project_id": "reservacion01-6aaa3",
+    "storage_bucket": "reservacion01-6aaa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871718845571:android:5302f49ae4072eecba6fb6",
+        "android_client_info": {
+          "package_name": "mx.com.virtualhand.reservacion01"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871718845571-jc99ipiqlsqlr3lhh1fn6fnh8ksdn3ci.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mx.com.virtualhand.reservacion01",
+            "certificate_hash": "4ed4c8bb232ed1afc0961607c17a1378fb03cf39"
+          }
+        },
+        {
+          "client_id": "871718845571-kau7le9pkf48ngl1hsedqvka31m4ntio.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtiazwfBwC9OtF8ND5KwABgpmIN8mWtkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871718845571-kau7le9pkf48ngl1hsedqvka31m4ntio.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871718845571:android:ab53fe3328975a16ba6fb6",
+        "android_client_info": {
+          "package_name": "mx.com.virtualhand.reservaclub02"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871718845571-6lqbjk0pa86lags3bmt8dipp1gmpki9l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "mx.com.virtualhand.reservaclub02",
+            "certificate_hash": "4ed4c8bb232ed1afc0961607c17a1378fb03cf39"
+          }
+        },
+        {
+          "client_id": "871718845571-kau7le9pkf48ngl1hsedqvka31m4ntio.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtiazwfBwC9OtF8ND5KwABgpmIN8mWtkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871718845571-kau7le9pkf48ngl1hsedqvka31m4ntio.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
